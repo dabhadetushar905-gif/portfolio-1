@@ -1,0 +1,339 @@
+/* ---------- RESET + GLOBAL (white border fix yahin se) ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background: #000;
+}
+
+body {
+    background-color: #000;   /* <-- white border ka main fix */
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;       /* side me white scroll/gap nahi aayega */
+}
+
+/* ---------- NAVBAR ---------- */
+.nav {
+    height: 90px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+.nav-menu a:hover {
+    color: rgb(120, 120, 255);
+}
+
+
+
+
+
+
+
+
+.nav-menu .hire-btn {
+    background:blue;
+    border-radius: 7px;
+    margin-left: 10px;
+    color: white;
+    border: none;
+}
+
+
+
+/* ---------- CONTAINER ---------- */
+.container {
+    width: 100%;
+    background-color: #000;
+    padding: 0 30px;
+    color: white;
+}
+
+/* ---------- COMMON SECTION ---------- */
+.sec {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #000;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 50px 30px;
+    gap: 30px;
+}
+
+/* ---------- HOME ---------- */
+.s1 {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    color: white;
+    background-color: #000;
+}
+
+.s1 .left {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 20px;
+    text-align: center;
+}
+
+.s1 .right {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+}
+
+.s1 .right img {
+    width: 90%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0px 10px 30px rgb(187, 187, 197);
+    border: 1px solid;
+}
+
+.s1 .left h1 { font-size: 70px; color: white; }
+.s1 .left h2 { font-size: 40px; color: white; }
+.s1 .left h3 { font-size: 22px; color: white; font-weight: normal; }
+
+.btn-con {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+
+.btn-con button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(rgb(4, 4, 36), rgb(24, 24, 98));
+}
+
+/* ---------- ABOUT ---------- */
+.s2 .top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    text-align: left;
+}
+
+.s2 .top h2 {
+    color: blue;
+}
+
+.s2main {
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 60px;
+    color: white;
+    background-color: #4631cf;
+    box-shadow: 0px 10px 30px rgb(187, 187, 197);
+    border: 3px solid;
+}
+
+.s2left {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 20px;
+}
+
+.s2right {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+/* ---------- SKILLS ---------- */
+.skill-heading {
+    width: 100%;
+    text-align: left;
+}
+
+.skill-heading h3 {
+    color: blue;
+    margin-bottom: 10px;
+}
+
+.skill-heading h1 {
+    font-size: 35px;
+}
+
+.con {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+}
+
+.ch {
+    background-color: rgb(51, 43, 204);
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+    overflow: hidden;
+    transition: 0.5s ease;
+}
+
+.con .ch {
+    min-height: 150px;
+}
+
+.con .ch:hover {
+    transform: translateY(-15px);
+    box-shadow: 0px 10px 25px rgba(214, 205, 205, 0.3);
+}
+
+/* ---------- PROJECTS ---------- */
+.con1 {
+    display: grid;
+    gap: 29px;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+}
+
+.con1 .ch {
+    min-height: 300px;
+    background-color: #000;
+    border: 2px solid rgb(233, 225, 225);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.con1 .ch:hover {
+    transform: translateY(-15px);
+    border: 2px solid darkblue;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ---------- CONTACT ---------- */
+.s5 {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+.contact-info {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-info h1 {
+    font-size: 40px;
+}
+
+.info-box {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.contact-form {
+    width: 45%;
+    background-color: rgb(0, 0, 0);
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid rgba(124, 114, 114, 0.4);
+    box-shadow: 0 5px 15px rgba(124, 114, 114, 0.133);
+    border: none;
+}
+
+.form-title {
+    margin-bottom: 20px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgb(128, 128, 128);
+    border-radius: 6px;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+.contact-form button {
+    padding: 13px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.copyright{
+
+
+    height: 80px;
+    background: #1e2897;
+    width:auto;
+    text-align: center;
+      justify-content: center;
+      padding: 30px;
+}
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+    .s1, .s5, .s2main { flex-direction: column; }
+    .s1 .left, .s1 .right,
+    .s2left, .s2right,
+    .contact-info, .contact-form { width: 100%; }
+    .s1 .left h1 { font-size: 45px; }
+    .con { grid-template-columns: repeat(2, 1fr); }
+    .con1 { grid-template-columns: 1fr; }
+}
